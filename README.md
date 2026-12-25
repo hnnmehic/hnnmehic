@@ -1,77 +1,37 @@
-# Hi 👋, I'm Hanan Mehic
+# Hanan Mehic
 
-### Software Developer | HTL Student | Backend & Cloud Enthusiast
+**Software Developer · iOS · AI & Automation** — Linz, Austria
 
-Building modern web applications and learning cloud-native technologies.
+I build native iOS apps, robust Java backends and AI workflows that take real work off people's hands.
+Software engineering student at HTBLA Leonding, open for projects.
 
-![Profile views](https://komarev.com/ghpvc/?username=hnnmehic&label=Profile%20views&color=0e75b6&style=flat)
+[Portfolio](https://hnnmehic.github.io) · [LinkedIn](https://www.linkedin.com/in/hanan-mehic-890563439)
 
----
+## Currently working on
 
-## 🚀 About Me
+| Project | What it is | My role | Stack |
+| --- | --- | --- | --- |
+| **SIXTOSIX** | Resource-focused care and daily-life app. Helps people who need support, their families and caregivers structure daily life, plan care and track health data. | Developer | iOS, Android, Quarkus, PostgreSQL |
+| **Neator AI** | AI companion for creators, from the first idea to the first paid collaboration: niche ideas, content plans, AI chat and analytics. | Development & Marketing | iOS, SwiftUI, LLM |
 
-- 🎓 HTL Student in Austria  
-- 💻 Developing applications with **Java, Angular, Node.js and PHP**
-- ☁️ Learning **Cloud & DevOps technologies**
-- 🐳 Working with **Docker, Kubernetes and Minikube**
-- 🧠 Interested in **backend development, distributed systems and modern web architectures**
+Both are in active development and their source is private. Details are on my [portfolio](https://hnnmehic.github.io/en/).
 
----
+## Tech stack
 
-## 🛠️ Technologies & Tools
+| Area | Tools |
+| --- | --- |
+| Mobile | Swift, SwiftUI |
+| Backend | Java, Quarkus, PostgreSQL |
+| Cloud & DevOps | Docker, Kubernetes, GitHub Actions, GitLab CI |
+| AI & Automation | n8n, LLM APIs |
+| Design | Figma |
 
-### Languages
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="30" height="30"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="30" height="30"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="30" height="30"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="30" height="30"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="30" height="30"/>
-</p>
+## Public repositories
 
-### Frameworks & Libraries
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" width="30" height="30"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="30" height="30"/>
-</p>
+- [hnnmehic.github.io](https://github.com/hnnmehic/hnnmehic.github.io): my portfolio, built with Astro, bilingual (DE/EN), deployed to GitHub Pages with GitHub Actions
+- [sixToSix](https://github.com/hnnmehic/sixToSix): care-service application with a Quarkus REST backend (Hibernate Panache, PostgreSQL), including functional and technical specification
+- [websockets-live-quiz](https://github.com/hnnmehic/websockets-live-quiz): real-time multiplayer quiz built with Quarkus WebSockets
 
-### Databases
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="30" height="30"/>
-</p>
+## Contact
 
-### DevOps & Cloud
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="30" height="30"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" width="30" height="30"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" width="30" height="30"/>
-</p>
-
-### Tools
-<p>
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="30" height="30"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" width="30" height="30"/>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-![Hanan's GitHub stats](https://github-readme-stats.vercel.app/api?username=hnnmehic&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hnnmehic&layout=compact)
-
----
-
-## 🔥 Featured Projects
-
-- Battleship Game (Java, JavaFX, JDBC)  
-- Angular Web Application  
-- Dockerized Web Server  
-- Kubernetes Deployment with Minikube  
-
----
-
-## 📫 Connect with me
-
-- GitHub: https://github.com/hnnmehic
+Project, job or just an idea? Reach me via my [portfolio](https://hnnmehic.github.io/en/#contact) or on [LinkedIn](https://www.linkedin.com/in/hanan-mehic-890563439).
