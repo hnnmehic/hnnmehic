@@ -29,6 +29,19 @@ Client work is private source. More on [hanomicdigital.com](https://hanomicdigit
 | AI & Automation | n8n, LLM APIs |
 | Design | Figma |
 
+## GitHub activity
+
+| | |
+| --- | --- |
+| Commits in 2026 | 1,635 |
+| Contributions in 2026 | 1,823 |
+| Commits since 2022 | 1,951 |
+| Pull requests | 32 |
+| Issues | 142 |
+| Repositories | 66 |
+
+As of 25 December 2026, including private repositories.
+
 ## Public repositories
 
 - [hnnmehic.github.io](https://github.com/hnnmehic/hnnmehic.github.io): my portfolio, built with Astro, bilingual (DE/EN), deployed to GitHub Pages with GitHub Actions
