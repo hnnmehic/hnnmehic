@@ -1,20 +1,23 @@
 # Hanan Mehic
 
-**Software Developer · iOS · AI & Automation** — Linz, Austria
+**Software Developer · Founder of hanomic digital** — Linz, Austria
 
-I build native iOS apps, robust Java backends and AI workflows that take real work off people's hands.
-Software engineering student at HTBLA Leonding, open for projects.
+I build native iOS apps, robust Java backends, websites and AI workflows that take real work off people's hands.
+With my sole proprietorship [hanomic digital](https://hanomicdigital.com) I develop apps, websites and AI automation for small and medium-sized businesses.
+Software engineering student at HTBLA Leonding.
 
-[Portfolio](https://hnnmehic.github.io) · [LinkedIn](https://www.linkedin.com/in/hanan-mehic-890563439)
+[Website](https://hanomicdigital.com) · [Portfolio](https://hnnmehic.github.io) · [LinkedIn](https://www.linkedin.com/in/hanan-mehic-890563439)
 
-## Currently working on
+## Work
 
-| Project | What it is | My role | Stack |
+| Project | What it is | My part | Status |
 | --- | --- | --- | --- |
-| **SIXTOSIX** | Resource-focused care and daily-life app. Helps people who need support, their families and caregivers structure daily life, plan care and track health data. | Developer | iOS, Android, Quarkus, PostgreSQL |
-| **Neator AI** | AI companion for creators, from the first idea to the first paid collaboration: niche ideas, content plans, AI chat and analytics. | Development & Marketing | iOS, SwiftUI, LLM |
+| **SIXTOSIX** | Care app for caregivers and relatives: derives a care plan from the anamnesis, turns it into daily tasks with reminders and documents vital signs. Built for iOS and Android with a Quarkus and PostgreSQL backend. | Developer | Coming soon to the App Store and Google Play |
+| **[ENORA](https://enora-es.com)** | Website for a Linz-based broker of used commercial vehicles and construction machinery, with a vehicle catalogue in eight languages. | Concept, design and development | Live |
+| **SIXZERO** | Online magazine for the 60+ generation with sections, search and newsletter. | Design and development | In testing |
+| **Neator AI** | AI companion for creators, from the first idea to the first paid collaboration: niche ideas, content plans, AI chat and analytics. | Development & Marketing | In development |
 
-Both are in active development and their source is private. Details are on my [portfolio](https://hnnmehic.github.io/en/).
+Client work is private source. More on [hanomicdigital.com](https://hanomicdigital.com/en/).
 
 ## Tech stack
 
@@ -34,4 +37,4 @@ Both are in active development and their source is private. Details are on my [p
 
 ## Contact
 
-Project, job or just an idea? Write to [hanan_mehic@protonmail.com](mailto:hanan_mehic@protonmail.com), or reach me via my [portfolio](https://hnnmehic.github.io/en/#contact) or on [LinkedIn](https://www.linkedin.com/in/hanan-mehic-890563439).
+Project, job or just an idea? Write to [hanan_mehic@protonmail.com](mailto:hanan_mehic@protonmail.com), or reach me via [hanomicdigital.com](https://hanomicdigital.com/en/) or on [LinkedIn](https://www.linkedin.com/in/hanan-mehic-890563439).
