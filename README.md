@@ -34,4 +34,4 @@ Both are in active development and their source is private. Details are on my [p
 
 ## Contact
 
-Project, job or just an idea? Reach me via my [portfolio](https://hnnmehic.github.io/en/#contact) or on [LinkedIn](https://www.linkedin.com/in/hanan-mehic-890563439).
+Project, job or just an idea? Write to [hanan_mehic@protonmail.com](mailto:hanan_mehic@protonmail.com), or reach me via my [portfolio](https://hnnmehic.github.io/en/#contact) or on [LinkedIn](https://www.linkedin.com/in/hanan-mehic-890563439).
